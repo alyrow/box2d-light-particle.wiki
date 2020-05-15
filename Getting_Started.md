@@ -26,7 +26,7 @@ dependencies {
 
 ## Use
 
-Now in your initialisation method make sure you initialised your box2D world and box2D lights:
+Now in your initialisation method make sure you initialize your box2D world and box2D lights:
 ```java
 ...
 Box2D.init();
@@ -38,7 +38,7 @@ rayHandler.setShadows(true);
 debugRenderer = new Box2DDebugRenderer();
 ...
 ```
-Now make  sure that you have a camera with `viewportWidth`, `viewportHeight`, position `x` and `y` set:
+Now make sure that you have a camera with `viewportWidth`, `viewportHeight`, position `x` and `y` set:
 ```java
 //Here it's for a tiled map with a ratio of `1/16`
 camera = new OrthographicCamera(80, 40);
@@ -46,7 +46,7 @@ camera.position.set(camera.viewportWidth / 2.0f, camera.viewportHeight / 2.0f, 1
 camera.update();
 ```
 Well, we can start to use `box2d-light-particle`.
-First, create particle rules:
+First, create rules for particles:
 ```java
 ParticleRules rules = new ParticleRules();
 ```
@@ -102,7 +102,7 @@ rayHandler.updateAndRender();
 ...
 ```
 
-Well, if you run this, you will have a beautifull effect as ember particles.
+Well, if you run this, you will have a beautiful effect as ember particles.
 
 ## Nexts steps
 
