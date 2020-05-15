@@ -10,7 +10,9 @@ This class create a particle system for manage your particles.
 public ParticleSystem(int type, World world, Camera camera)
 ```
 `type`: Particles type. See [Particle types](#particle-type)
+
 `world`: If you want collisions between particles and others object put your box2D world. If not put `null`.
+
 `camera`: For show particles and calculate if particles are outside the screen.
 
 ### Methods:
