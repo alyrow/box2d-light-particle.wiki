@@ -1,6 +1,7 @@
 # DOCUMENTATION
 
-## Particle system: `ParticleSytem`
+## Particle system
+`ParticleSytem`
 
 This class create a particle system for manage your particles.
 
@@ -93,3 +94,34 @@ For only show the light.
 ```java
 ParticleType.NOTHING
 ```
+
+## Particle rules
+`ParticleRules`
+
+### Using:
+
+```java
+public ParticleRules()
+```
+
+### Methods:
+
+```java
+public void setLife(ParticleLife life)
+```
+Set life of particles with (`ParticleLife`)[#particle-life] object.
+
+```java
+public void setNumber(ParticleEmissionNumber number)
+```
+Set number of particles emitted with (`ParticleEmissionNumber`)[#particle-emission-number] object.
+
+```java
+public void setDuration(ParticleEmissionDuration duration)
+```
+Set duration of emission with (`ParticleEmissionDuration`)[#particle-emission-duration] object.
+
+```java
+public void setLight(ParticleEmissionLight light)
+```
+Set light of particles with (`ParticleEmissionLight`)[#particle-emission-light] object.
