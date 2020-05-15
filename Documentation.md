@@ -64,3 +64,32 @@ public void disableBlending(int srcFunc, int dstFunc
 public void setBlendFunctionSeparate(int srcFuncColor, int dstFuncColor, int srcFuncAlpha, int dstFuncAlpha)
 ```
 Blending functions for the sprite batch.
+
+## Particle Type
+
+### HALO
+
+This particle type has a base texture. However you can set a custom texture. The difference with [TEXTURE](#texture) type is that the texture will be tinted with light color.
+
+#### Use:
+```java
+ParticleType.HALO
+```
+
+### TEXTURE
+
+For use custom texture.
+
+#### Use:
+```java
+ParticleType.TEXTURE
+```
+
+### NOTHING
+
+For only show the light.
+
+#### Use:
+```java
+ParticleType.NOTHING
+```
