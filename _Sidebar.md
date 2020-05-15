@@ -1,4 +1,4 @@
-# DOCUMENTATION
+## DOCUMENTATION
 - [Particle system](documentation#particle-system)
 - [Particle Type](documentation#particle-type)
    - [HALO](documentation#halo)
