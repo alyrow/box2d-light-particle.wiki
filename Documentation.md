@@ -168,8 +168,11 @@ Set if emission is infinite or not.
 public ParticleEmissionLight(RayHandler rayHandler, int rays, Color color, float distance)
 ```
 `rayHandler`: Put your `RayHandler` here.
+
 `rays`: Number of rays that have lights. More is more realistic
+
 `color`: Color of the lights
+
 `distance`: Distance of the lights
 
 ### Particle emission light random
@@ -179,9 +182,13 @@ public ParticleEmissionLight(RayHandler rayHandler, int rays, Color color, float
 public ParticleEmissionLightRandom(RayHandler rayHandler, int rays, Color color, float distance_min, float distance_max)
 ```
 `rayHandler`: Put your `RayHandler` here.
+
 `rays`: Number of rays that have lights. More is more realistic
+
 `color`: Color of the lights
+
 `distance_min`: Minimum distance of the lights
+
 `distance_max`: Maximum distance of the lights
 
 ### Particle emission number
@@ -191,6 +198,7 @@ public ParticleEmissionLightRandom(RayHandler rayHandler, int rays, Color color,
 public ParticleEmissionNumber(int mode, int number)
 ```
 `mode`: Mode of the emission. See _Mode_ below.
+
 `number`: Number of particles
 
 #### Mode:
@@ -214,7 +222,9 @@ ParticleEmissionNumber.PER_SECONDS
 public ParticleEmissionNumberRandom(int mode, int min, int max)
 ```
 `mode`: See upper
+
 `min`: Minimum number of particles
+
 `max`: Maximum number of particles
 
 ### Particle life
@@ -229,6 +239,7 @@ public ParticleLife(float life)
 public ParticleLife(float life, boolean outer)
 ```
 `life`: Life of particles in seconds
+
 `outer`: If true, particles survive `life` seconds outside the screen then die.
 
 ### Particle life random
@@ -238,11 +249,16 @@ public ParticleLife(float life, boolean outer)
 public ParticleLife(float life_min, float life_max)
 ```
 `life_min`: Minimum life of particles in seconds
+
 `life_max`: Minimum life of particles in seconds
 
 ```java
 public ParticleLifeRandom(float life_min, float life_max, boolean outer)
 ```
 `life_min`: Minimum life of particles in seconds
+
 `life_max`: Minimum life of particles in seconds
+
 `outer`: If true, particles survive `life` seconds outside the screen then die.
+
+## Class `physics`
