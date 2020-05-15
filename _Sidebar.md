@@ -1,28 +1,28 @@
 # DOCUMENTATION
-- Particle system
-- Particle Type
-   - HALO
-   - TEXTURE
-   - NOTHING
-- Particle rules
-- Class `texture`
-   - Particle texture
-- Class `rules`
-   - Particle emission duration
-   - Particle emission light
-   - Particle emission light random
-   - Particle emission number
-      - Mode:
-         - `INNER_SCREEN`
-         - `PER_SECONDS`
-   - Particle emission number random
-   - Particle life
-   - Particle life random
-- Class `physics`
-   - Physic manger
-   - `PhysicForce`
-   - Brownian force
-   - Linear force
-   - Random linear force
-   - Radial force
-   - Random radial force
+- [Particle system](documentation#particle-system)
+- [Particle Type](documentation#particle-type)
+   - [HALO](documentation#halo)
+   - [TEXTURE](documentation#texture)
+   - [NOTHING](documentation#nothing)
+- [Particle rules](documentation#particle-rules)
+- [Class `texture`](documentation#class-texture)
+   - [Particle texture](documentation#particle-texture)
+- [Class `rules`](documentation#class-rules)
+   - [Particle emission duration](documentation#particle-emission-duration)
+   - [Particle emission light](documentation#particle-emission-light)
+   - [Particle emission light random](documentation#particle-emission-light-random)
+   - [Particle emission number](documentation#particle-emission-number)
+      - [Mode](documentation#mode)
+         - [`INNER_SCREEN`](documentation#inner_screen)
+         - [`PER_SECONDS`](documentation#per_seconds)
+   - [Particle emission number random](documentation#particle-emission-number-random)
+   - [Particle life](documentation#particle-life)
+   - [Particle life random](documentation#particle-life-random)
+- [Class `physics`](documentation#class-physics)
+   - [Physic manger](documentation#physic-manager)
+   - [`PhysicForce`](documentation#physic-force)
+   - [Brownian force](documentation#brownian-force)
+   - [Linear force](documentation#linear-force)
+   - [Random linear force](documentation#random-linear-force)
+   - [Radial force](documentation#radial-force)
+   - [Random radial force](documentation#random-radial-force)
