@@ -19,7 +19,7 @@
    - [Particle life](documentation#particle-life)
    - [Particle life random](documentation#particle-life-random)
 - [Class `physics`](documentation#class-physics)
-   - [Physic manger](documentation#physic-manager)
+   - [Physic manager](documentation#physic-manager)
    - [`PhysicForce`](documentation#physic-force)
    - [Brownian force](documentation#brownian-force)
    - [Linear force](documentation#linear-force)
