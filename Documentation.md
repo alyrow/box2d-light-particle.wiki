@@ -125,3 +125,124 @@ Set duration of emission with [`ParticleEmissionDuration`](#particle-emission-du
 public void setLight(ParticleEmissionLight light)
 ```
 Set light of particles with [`ParticleEmissionLight`](#particle-emission-light) object.
+
+## Class `texture`
+### Particle texture
+`ParticleTexture`
+
+#### Usage:
+```java
+public ParticleTexture(String path)
+```
+`path`: Path of your texture.
+
+## Class `rules`
+### Particle emission duration
+`ParticleEmissionDuration`
+
+#### Use:
+```java
+public ParticleEmissionDuration(float duration)
+```
+`duration`: Duration of the emission in seconds.
+
+```java
+public ParticleEmissionDuration(boolean infinite)
+```
+`infinite`: Set infinite duration. **Always put `true`!**
+
+#### Methods:
+```java
+public void setDuration(float duration)
+```
+Set the duration of emission in seconds
+```java
+public void setInfinite(boolean infinite)
+```
+Set if emission is infinite or not.
+
+### Particle emission light
+`ParticleEmissionLight`
+#### Use:
+```java
+public ParticleEmissionLight(RayHandler rayHandler, int rays, Color color, float distance)
+```
+`rayHandler`: Put your `RayHandler` here.
+`rays`: Number of rays that have lights. More is more realistic
+`color`: Color of the lights
+`distance`: Distance of the lights
+
+### Particle emission light random
+`ParticleEmissionLightRandom`
+#### Use:
+```java
+public ParticleEmissionLightRandom(RayHandler rayHandler, int rays, Color color, float distance_min, float distance_max)
+```
+`rayHandler`: Put your `RayHandler` here.
+`rays`: Number of rays that have lights. More is more realistic
+`color`: Color of the lights
+`distance_min`: Minimum distance of the lights
+`distance_max`: Maximum distance of the lights
+
+### Particle emission number
+`ParticleEmissionNumber`
+#### Use:
+```java
+public ParticleEmissionNumber(int mode, int number)
+```
+`mode`: Mode of the emission. See _Mode_ below.
+`number`: Number of particles
+
+#### Mode:
+##### `INNER_SCREEN`
+Number of particles visible in the screen.
+###### Usage:
+```java
+ParticleEmissionNumber.INNER_SCREEN
+```
+##### `PER_SECONDS`
+Number of particles emitted per second
+###### Usage:
+```java
+ParticleEmissionNumber.PER_SECONDS
+```
+
+### Particle emission number random
+`ParticleEmissionNumberRandom`
+#### Usage:
+```java
+public ParticleEmissionNumberRandom(int mode, int min, int max)
+```
+`mode`: See upper
+`min`: Minimum number of particles
+`max`: Maximum number of particles
+
+### Particle life
+`ParticleLife`
+#### Usage:
+```java
+public ParticleLife(float life)
+```
+`life`: Life of particles in seconds
+
+```java
+public ParticleLife(float life, boolean outer)
+```
+`life`: Life of particles in seconds
+`outer`: If true, particles survive `life` seconds outside the screen then die.
+
+### Particle life random
+`ParticleLifeRandom`
+#### Usage:
+```java
+public ParticleLife(float life_min, float life_max)
+```
+`life_min`: Minimum life of particles in seconds
+`life_max`: Minimum life of particles in seconds
+
+```java
+public ParticleLifeRandom(float life_min, float life_max, boolean outer)
+```
+`life_min`: Minimum life of particles in seconds
+`life_max`: Minimum life of particles in seconds
+`outer`: If true, particles survive `life` seconds outside the screen then die.
