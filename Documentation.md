@@ -262,7 +262,7 @@ public ParticleLifeRandom(float life_min, float life_max, boolean outer)
 `outer`: If true, particles survive `life` seconds outside the screen then die.
 
 ## Class `physics`
-### Physic manger
+### Physic manager
 `PhysicManager`
 #### Use:
 ```java
