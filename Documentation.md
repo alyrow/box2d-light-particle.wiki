@@ -262,3 +262,68 @@ public ParticleLifeRandom(float life_min, float life_max, boolean outer)
 `outer`: If true, particles survive `life` seconds outside the screen then die.
 
 ## Class `physics`
+### Physic manger
+`PhysicManager`
+#### Use:
+```java
+public PhysicManager()
+```
+#### Methods:
+```java
+public void addForce(PhysicForce force)
+```
+Add force to the physic manager
+```java
+public void removeForce(PhysicForce force)
+```
+Remove force to the physic manager
+
+### `PhysicForce`
+This is the base class for make forces. See [improve this library](improve-library#create-force) for more details.
+
+### Brownian force
+`BrownianForce`
+#### Use:
+```java
+public BrownianForce(float strength, long seed, double frequency)
+```
+`strength`: Strength of the force
+
+`seed`: Seed of the force
+
+`frequency`: Lower means more quiet
+
+```java
+public BrownianForce(float strength_x, float strength_y, long seed, double frequency)
+```
+`strength_x`: Strength of the force for x axis
+
+`strength_y`: Strength of the force for y axis
+
+`seed`: Seed of the force
+
+`frequency`: Lower means more quiet
+
+### Linear force
+`LinearForce`
+#### Use:
+```java
+public LinearForce(float vx, float vy)
+```
+`vx`: x axis intensity
+
+`vy`: y axis intensity
+
+### Random linear force
+`RandomLinearForce`
+#### Use:
+```java
+public RandomLinearForce(float vx_min, float vx_max, float vy_min, float vy_max)
+```
+`vx_min`: Min value for x axis
+
+`vx_max`: Max value for x axis
+
+`vy_min`: Min value for y axis
+
+`vy_max`: Max value for y axis
