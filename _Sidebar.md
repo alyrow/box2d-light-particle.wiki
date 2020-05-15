@@ -1,101 +1,28 @@
 # DOCUMENTATION
-
-## Particle system
-
-### Using:
-
-### Methods:
-
-## Particle Type
-
-### HALO
-
-#### Use:
-
-### TEXTURE
-
-#### Use:
-
-### NOTHING
-
-#### Use:
-
-## Particle rules
-
-### Using:
-
-### Methods:
-
-## Class `texture`
-### Particle texture
-
-#### Usage:
-
-## Class `rules`
-### Particle emission duration
-
-#### Use:
-
-#### Methods:
-
-### Particle emission light
-
-#### Use:
-
-### Particle emission light random
-
-#### Use:
-
-### Particle emission number
-
-#### Use:
-
-#### Mode:
-##### `INNER_SCREEN`
-
-###### Usage:
-
-##### `PER_SECONDS`
-
-###### Usage:
-
-### Particle emission number random
-
-#### Usage:
-
-### Particle life
-
-#### Usage:
-
-### Particle life random
-
-#### Usage:
-
-## Class `physics`
-### Physic manger
-
-#### Use:
-
-#### Methods:
-
-### `PhysicForce`
-
-### Brownian force
-
-#### Use:
-
-### Linear force
-
-#### Use:
-
-### Random linear force
-
-#### Use:
-
-### Radial force
-
-#### Use:
-
-### Random radial force
-
-#### Use:
+- Particle system
+- Particle Type
+   - HALO
+   - TEXTURE
+   - NOTHING
+- Particle rules
+- Class `texture`
+   - Particle texture
+- Class `rules`
+   - Particle emission duration
+   - Particle emission light
+   - Particle emission light random
+   - Particle emission number
+      - Mode:
+         - `INNER_SCREEN`
+         - `PER_SECONDS`
+   - Particle emission number random
+   - Particle life
+   - Particle life random
+- Class `physics`
+   - Physic manger
+   - `PhysicForce`
+   - Brownian force
+   - Linear force
+   - Random linear force
+   - Radial force
+   - Random radial force
