@@ -327,3 +327,21 @@ public RandomLinearForce(float vx_min, float vx_max, float vy_min, float vy_max)
 `vy_min`: Min value for y axis
 
 `vy_max`: Max value for y axis
+
+### Radial force
+`RadialForce`
+#### Use:
+```java
+public RadialForce(float strength)
+```
+`strength`: Strength of the force
+
+### Random radial force
+`RandomRadialForce`
+#### Use:
+```java
+public RandomRadialForce(float strength_min, float strength_max)
+```
+`strength_min`: Minimum strength of the force
+
+`strength_max`: Maximum strength of the force
