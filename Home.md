@@ -6,6 +6,6 @@ Welcome to the box2d-light-particle wiki!
 
 [Documentation](Documentation)
 
-[Javadoc](https://alyrow.github.io/box2d-light-particle/docs/javadoc/index.html)
+[Javadoc](https://alyrow.github.io/box2d-light-particle/docs/javadoc/v1.0.1/index.html)
 
 [Improve this library](improve-library)
