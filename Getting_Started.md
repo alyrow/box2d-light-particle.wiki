@@ -20,7 +20,7 @@ allprojects {
 Then, add this dependencie:
 ```gradle
 dependencies {
-	implementation 'com.github.alyrow:box2d-light-particle:v1.0.0'
+	implementation 'com.github.alyrow:box2d-light-particle:v1.0.1'
 }
 ```
 
