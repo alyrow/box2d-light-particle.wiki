@@ -7,6 +7,7 @@
 - [Particle rules](documentation#particle-rules)
 - [Class `texture`](documentation#class-texture)
    - [Particle texture](documentation#particle-texture)
+   - [Random particle texture](documentation#random-particle-texture)
 - [Class `rules`](documentation#class-rules)
    - [Particle emission duration](documentation#particle-emission-duration)
    - [Particle emission light](documentation#particle-emission-light)
