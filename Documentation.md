@@ -136,6 +136,25 @@ public ParticleTexture(String path)
 ```
 `path`: Path of your texture.
 
+### Random particle texture
+`RandomParticleTexture`
+
+#### Usage:
+```java
+public RandomParticleTexture()
+```
+
+#### Methods:
+```java
+public void addTexture(Texture texture)
+```
+Add a texture to the system
+
+```java
+public void removeTexture(Texture texture)
+```
+Remove a texture from the system
+
 ## Class `rules`
 ### Particle emission duration
 `ParticleEmissionDuration`
@@ -175,6 +194,16 @@ public ParticleEmissionLight(RayHandler rayHandler, int rays, Color color, float
 
 `distance`: Distance of the lights
 
+```java
+public ParticleEmissionLight()
+```
+**Use this if you doesn't want to use box2d light!**
+
+```java
+public ParticleEmissionLight(Color color)
+```
+**Use this if you doesn't want to use box2d light but tint your particles in HALO mode!**
+
 ### Particle emission light random
 `ParticleEmissionLightRandom`
 #### Use:
@@ -200,6 +229,12 @@ public ParticleEmissionNumber(int mode, int number)
 `mode`: Mode of the emission. See _Mode_ below.
 
 `number`: Number of particles
+
+#### Method:
+```java
+public void setDelay(int seconds)
+```
+Set a delay in seconds between emission and **only** with `PER_SECONDS` mode!
 
 #### Mode:
 ##### `INNER_SCREEN`
